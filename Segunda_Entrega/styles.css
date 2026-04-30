@@ -1,0 +1,223 @@
+/* ================= RESET ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/*Elementos de la clase*/
+
+
+/* ================= BODY ================= */
+body {
+    font-family: Arial, sans-serif;
+    padding-top: 80px; /* Espacio para header fijo */
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+
+    /* porpiedades para la imagen de fondo */
+    background-image: url('imagenes/fondo_body2.jpg');
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-attachment: fixed; /* Propiedad clave */
+    background-size: cover; /* Ajusta la imagen al tamaño de la pantalla */ 
+}
+
+/* ================= HEADER ================= */
+.header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: rgba(17, 120, 180, 0.8);
+    padding: 10px 20px;
+    z-index: 1000;
+}
+
+.header_container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav_menu {
+    display: flex;
+    gap: 10px;
+}
+
+/* Botones */
+.btn {
+    padding: 8px 15px;
+    border-radius: 10px;
+    border: none;
+    background-color: #ddd;
+    cursor: pointer;
+}
+
+/* Clases específicas */
+/* .btn_habilidades {}
+.btn_proyectos {}
+.btn_experiencia {}
+.btn_contacto {} */
+
+/* ================= PERFIL ================= */
+.perfil {
+    background-color: rgba(29, 61, 119, 0.5);
+    padding: 40px;
+    /* border-color: green; */
+
+}
+
+.perfil_container {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    /*border-color: red;*/
+}
+
+/* Foto */
+.perfil_foto img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+}
+
+/* Info */
+.perfil_info {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.perfil_info h1 {
+    background-color: rgba(17, 120, 180, 0.8);
+    padding: 10px;
+}
+
+.perfil_info p {
+    border: 2px solid rgb(59, 140, 151);
+    color: white;
+    padding: 10px;
+}
+
+/* ================= TITULOS ================= */
+.titulo_seccion {
+    background-color:  rgba(17, 120, 180, 0.8);
+    display: inline-block;
+    padding: 10px;
+    margin: 20px;
+}
+
+/* ================= HABILIDADES ================= */
+.habilidades {
+    padding: 20px;
+    background-color: rgba(29, 61, 119, 0.5);
+    border: solid red;
+}
+
+.contenedor_habilidades {
+    display: flex;
+    justify-content: center;
+}
+
+/* estilo del contenedor del carrusel */
+.carrusel_habilidades {
+    width: 80%;
+    height: 200px;
+    background-color: #4adb06;
+}
+
+/* ================= PROYECTOS ================= */
+.proyectos {
+    padding: 20px;
+    background-color: rgba(29, 61, 119, 0.6);
+}
+
+.contenedor_proyectos {
+    display: flex;
+    justify-content: center;
+}
+
+/* Estilo contenedor carrusel proyectos*/ 
+.carrusel_proyectos {   
+    /* Correccion de espacios */ 
+    height: 250px;
+    width: 80%;
+    margin: 0 auto;
+    background-color: rgba(17, 120, 180, 0.8);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    overflow: hidden; /* evita que se salga */
+    padding: 10px;
+}
+
+/* ================= EXPERIENCIA ================= */
+.experiencia {
+    padding: 20px;
+    background-color: rgba(29, 61, 119, 0.5);
+}
+
+.lista_experiencia {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.item_experiencia {
+    display: flex;
+    gap: 20px;
+    border: 5px solid #131d77;
+    padding: 10px;
+    background-color: rgba(63, 69, 80, 0.3);
+}
+
+.anio {
+    background-color: #ccc;
+    padding: 10px;
+    min-width: 80px;
+    text-align: center;
+}
+
+.descripcion {
+    flex: 1;
+    background-color: #ddd;
+    padding: 10px;
+}
+
+/* ================= FOOTER ================= */
+.footer {
+    background-color: rgba(17, 120, 180, 0.8);
+    padding: 20px;
+}
+
+.footer_container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Correo */
+.correo_container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Redes */
+.redes {
+    display: flex;
+    gap: 10px;
+}
+
+.redes img {
+    width: 40px;
+    height: 40px;
+}
